@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
+import MapEmbed from '../components/MapEmbed.jsx'
 
 const words = ['Graphics', 'Ads', 'Logos', 'Instagram Posts', 'YouTube Videos & Edits', 'Wedding Films', 'Brand Videos']
 
@@ -394,11 +395,7 @@ export default function Home() {
 
       
       <div className="right">
-        <iframe
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1091.1346313139468!2d83.57453523958138!3d27.24885039993268!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3996a78988069b51%3A0x90a440b1776cee13!2sRadha%20Photo%20Studio!5e1!3m2!1sen!2sin!4v1781002990688!5m2!1sen!2sin"
-          loading="lazy"
-          allowFullScreen title="Our location">
-        </iframe>
+        <MapEmbed />
       </div>
 
     </div>
