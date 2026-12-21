@@ -1,10 +1,9 @@
-import SubHeader from '../components/SubHeader.jsx'
 import { Link } from 'react-router-dom'
 
 export default function PhotoFramingPrinting() {
   return (
     <>
-<SubHeader />
+
 <section className="section">
     <div className="container">
 
@@ -266,11 +265,6 @@ export default function PhotoFramingPrinting() {
       </div>
     </div>
   </section>
-<footer className="footer">
-    <div className="container">
-      <p>© 2025 SVM GroWin. All rights reserved.</p>
-    </div>
-  </footer>
     </>
   )
 }

@@ -1,10 +1,9 @@
-import SubHeader from '../components/SubHeader.jsx'
 import { Link } from 'react-router-dom'
 
 export default function WeddingShoot() {
   return (
     <>
-<SubHeader />
+
 <section className="section">
     <div className="container">
      
@@ -216,11 +215,6 @@ Professional wedding photography services including pre-wedding shoots, candid p
       </div>
     </div>
   </section>
-<footer className="footer">
-    <div className="container">
-      <p>© 2025 SVM GroWin. All rights reserved.</p>
-    </div>
-  </footer>
     </>
   )
 }

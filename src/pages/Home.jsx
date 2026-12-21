@@ -11,7 +11,6 @@ function sendToWhatsApp(e) {
 }
 
 export default function Home() {
-  const [menuOpen, setMenuOpen] = useState(false)
   const [word, setWord] = useState(words[0])
   const [fading, setFading] = useState(false)
 
@@ -34,27 +33,6 @@ export default function Home() {
 
   return (
     <>
-
-  
-  <header className="navbar">
-    <div className="container nav-inner">
-      <div className="logo">SVM<span style={{ color: 'rgb(165, 6, 228)' }}>Gro</span><span>Win</span></div>
-      <nav className={menuOpen ? "nav-links active" : "nav-links"} id="nav-links" onClick={() => setMenuOpen(false)}>
-        <a href="#hero">Home</a>
-        <a href="#services">Services</a>
-        <a href="#portfolio">Portfolio</a>
-        <a href="#about">About</a>
-        <Link to="/blogs">Blogs</Link>
-        <a href="#contact">Contact</a>
-        
-      </nav>
-      <div className="nav-lg">
-  <a href="https://wa.me/916383814585" target="_blank" rel="noreferrer"><img src="/wlogo.png" alt="WhatsApp" /></a>
-</div>
-
-      <div className="menu-toggle" id="menu-toggle" onClick={() => setMenuOpen((open) => !open)}>☰</div>
-    </div>
-  </header>
 
  
 <section id="hero" className="hero section">
@@ -83,25 +61,6 @@ export default function Home() {
     </div>
   </div>
 </section>
-
-
-<div className="social-floating">
-  <a href="https://www.facebook.com/" target="_blank" rel="noreferrer" className="social-icon">
-    <img src="/assets/social_icons/fb.png" alt="Facebook" />
-  </a>
-  <a href="https://www.instagram.com/" target="_blank" rel="noreferrer" className="social-icon">
-    <img src="/assets/social_icons/insta.png" alt="Instagram" />
-  </a>
-  <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" className="social-icon">
-    <img src="/assets/social_icons/linkd.png" alt="LinkedIn" />
-  </a>
-  <a href="https://www.youtube.com/" target="_blank" rel="noreferrer" className="social-icon">
-    <img src="/assets/social_icons/yout.png" alt="YouTube" />
-  </a>
-  <a href="https://twitter.com/" target="_blank" rel="noreferrer" className="social-icon">
-    <img src="/assets/social_icons/x.png" alt="Twitter" />
-  </a>
-</div>
 
   
 <section id="services" className="services section">
@@ -454,22 +413,6 @@ export default function Home() {
   </a>
 </div>
 </section>
-
-
-  
-  <footer className="footer">
-    <div className="container footer-inner">
-      <div>© 2025 <strong>SVM GroWin</strong>. All Rights Reserved.</div>
-      <div className="foot-links">
-        <a href="#hero">Home</a>
-        <a href="#services">Services</a>
-        <a href="#portfolio">Portfolio</a>
-        <a href="#about">About</a>
-        <Link to="/blogs">Blogs</Link>
-        <a href="#contact">Contact</a>
-      </div>
-    </div>
-  </footer>
     </>
   )
 }

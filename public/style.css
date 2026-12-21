@@ -57,9 +57,10 @@ a{color:inherit;text-decoration:none}
   will-change: transform, opacity;
 }
 @keyframes floatUp{
-  0%{ transform: translateY(120vh) rotate(45deg); opacity:.0 }
-  10%{ opacity:.9 }
-  100%{ transform: translateY(-20vh) rotate(405deg); opacity:.0 }
+  0%{ transform: translateY(120vh) rotate(45deg); opacity:0 }
+  10%{ opacity:.10 }
+  90%{ opacity:.10}
+  100%{ transform: translateY(-20vh) rotate(405deg); opacity:0 }
 }
 
 /* ---- existing styles (same as tera code) ---- */
@@ -98,6 +99,28 @@ a{color:inherit;text-decoration:none}
 .nav-lg img:hover{
   transform: scale(1.5);
 }
+
+/* --------------------------Book Button Styles ------------------ */
+.pop-blink {
+  animation: popEffect 1.2s infinite ease-in-out;
+}
+
+@keyframes popEffect {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 rgba(255, 255, 255, 0);
+  }
+  50% {
+    transform: scale(1.12);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.6);
+  }
+}
+#book-btn {
+  padding: 5px 10px;
+  font-size: 13px;
+  width: fit-content;
+}
+
 /* --- Responsive Navbar --- */
 .menu-toggle{
   display:none;
@@ -1114,3 +1137,45 @@ a{color:inherit;text-decoration:none}
 }
 #changing-text { transition: opacity .22s ease; }
 #changing-text.fade-out { opacity: .2; }
+
+/* ---------- Responsive fixes (all inner pages) ---------- */
+.container{ padding:0 20px }
+.section-title, .project-intro h2, .project-intro p{ overflow-wrap:anywhere }
+.project-details{ margin-top:40px }
+.project-details h3{ color:#fff; margin:0 0 6px }
+.project-details ul{ color:#cdd3d9; line-height:1.9; padding-left:20px }
+.footer .container{ padding-top:18px; padding-bottom:18px }
+.footer p{ margin:0; color:var(--muted) }
+
+/* project-intro: stack content instead of putting it side by side */
+.project-intro{ flex-direction:column; justify-content:center; align-items:stretch }
+.project-intro:not(:has(.intro-img)){ min-height:0 }
+
+@media (max-width: 992px){
+  .process-grid{ grid-template-columns:repeat(2,1fr) }
+  .project-stats{ grid-template-columns:repeat(2,1fr) }
+}
+
+@media (max-width: 768px){
+  .section{ padding:80px 0 50px }
+  .container{ padding:0 16px }
+  .logo{ font-size:18px }
+  .project-stats{ margin:30px 0; gap:12px }
+  .stat-card{ padding:18px 10px }
+  .stat-card h2{ font-size:30px }
+  .process-grid{ grid-template-columns:1fr; gap:14px }
+  .process-card{ padding:20px }
+  .testimonial{ padding:24px 18px; margin-top:30px }
+  .testimonial p{ font-size:16px }
+  .project-details{ margin-top:30px }
+  .tech-stack{ gap:10px }
+  .tech-stack span{ padding:8px 14px; font-size:14px }
+  .footer .container{ text-align:center }
+  .nav-links{ z-index:20 }
+}
+
+@media (max-width: 420px){
+  .project-stats{ grid-template-columns:1fr }
+  .project-badge{ font-size:12px; line-height:1.5 }
+  .btn{ width:100% }
+}

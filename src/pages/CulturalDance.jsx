@@ -1,10 +1,9 @@
-import SubHeader from '../components/SubHeader.jsx'
 import { Link } from 'react-router-dom'
 
 export default function CulturalDance() {
   return (
     <>
-<SubHeader />
+
 <section className="section">
     <div className="container">
 <h1 className="section-title">Orchestra &amp; Cultural Events</h1>
@@ -263,11 +262,6 @@ Professional orchestra parties, dance groups, cultural programs, stage performan
       </div>
     </div>
   </section>
-<footer className="footer">
-    <div className="container">
-      <p>© 2025 SVM GroWin. All rights reserved.</p>
-    </div>
-  </footer>
     </>
   )
 }

@@ -1,10 +1,9 @@
-import SubHeader from '../components/SubHeader.jsx'
 import { Link } from 'react-router-dom'
 
 export default function VehicleServices() {
   return (
     <>
-<SubHeader />
+
 <section className="section">
     <div className="container">
 
@@ -200,11 +199,6 @@ Reliable vehicle rental and transportation services including cars, buses, Boler
 </div>
     </div>
   </section>
-<footer className="footer">
-    <div className="container">
-      <p>© 2025 SVM GroWin. All rights reserved.</p>
-    </div>
-  </footer>
     </>
   )
 }

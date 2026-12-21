@@ -1,10 +1,9 @@
-import SubHeader from '../components/SubHeader.jsx'
 import { Link } from 'react-router-dom'
 
 export default function TentHouseEventServices() {
   return (
     <>
-<SubHeader />
+
 <section className="section">
     <div className="container">
 <h1 className="section-title">Tent House &amp; Event Services</h1>
@@ -285,11 +284,6 @@ video editing were all managed perfectly. Highly recommended."
       </div>
     </div>
   </section>
-<footer className="footer">
-    <div className="container">
-      <p>© 2025 SVM GroWin. All rights reserved.</p>
-    </div>
-  </footer>
     </>
   )
 }

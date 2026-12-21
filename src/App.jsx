@@ -1,6 +1,7 @@
 import { useEffect } from 'react'
 import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom'
 import Background from './Background.jsx'
+import Layout from './components/Layout.jsx'
 import Home from './pages/Home.jsx'
 import BanquetHall from './pages/BanquetHall.jsx'
 import CulturalDance from './pages/CulturalDance.jsx'
@@ -30,7 +31,7 @@ const pages = [
 ]
 
 function PageEffects() {
-  const { pathname, hash } = useLocation()
+  const { pathname, hash, key } = useLocation()
 
   useEffect(() => {
     document.title = pages.find(([path]) => path === pathname)?.[2] ?? 'SVMGroWin'
@@ -46,7 +47,7 @@ function PageEffects() {
     const target = hash && document.getElementById(hash.slice(1))
     if (target) target.scrollIntoView()
     else window.scrollTo({ top: 0, behavior: 'instant' })
-  }, [pathname, hash])
+  }, [pathname, hash, key])
 
   return null
 }
@@ -55,10 +56,12 @@ export default function App() {
   return (
     <BrowserRouter>
       <Background />
+      <Layout>
       <Routes>
         {pages.map(([path, Page]) => <Route key={path} path={path} element={<Page />} />)}
         <Route path="*" element={<Home />} />
       </Routes>
+      </Layout>
       <PageEffects />
     </BrowserRouter>
   )
